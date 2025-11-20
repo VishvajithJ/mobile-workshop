@@ -30,8 +30,8 @@ Step 7: Save and run the application.
 ```
 /*
 Program to print the text “ExplicitIntent”.
-Developed by: Rahul B
-Registeration Number : 212222220032
+Developed by: Vishvajith J
+Registeration Number : 212222220058
 */
 ```
 
